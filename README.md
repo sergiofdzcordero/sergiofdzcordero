@@ -1,30 +1,20 @@
 # Sergio Fernández Cordero
 
-AI & Technology Consulting Intern at EY wavespace · Final-year Mathematical Engineering and AI student at Comillas ICAI, Madrid · Class of 2027
+AI & Technology Consulting Intern at EY wavespace · Final-year Mathematical Engineering & AI student at Comillas ICAI, Madrid · Class of 2027
 
-I work on retrieval, agent evaluation and optimisation. For my final-year project, I’m comparing classical and neural recommenders and exploring how retrieved evidence can explain a recommendation.
+I work on retrieval, agent evaluation and optimisation. Here are my browser adaptations of university projects, including collaborative work. Each demo runs locally in your browser.
 
-## Try a project
+**[Open the interactive portfolio ↗](https://sergiofdzcordero.github.io/coverage-lab/gallery.html)**　·　[LinkedIn](https://www.linkedin.com/in/sergiofdzzcordero/)　·　[Research contribution](https://doi.org/10.7343/as-2025-817)
 
-**[Coverage Lab ↗](https://sergiofdzcordero.github.io/coverage-lab/)**  
-Can you cover 64 of 160 incidents with two new defibrillators? Keep the radius at 140 m, pick your sites and compare your answer with the exact optimum. I built this standalone simulation with synthetic data to illustrate a team project on AED placement in Madrid.
+<table>
+<tr><td width="50%" valign="top"><a href="https://sergiofdzcordero.github.io/coverage-lab/index.html"><img width="100%" alt="AED placement" src="index.jpg"></a></td><td width="50%" valign="top"><a href="https://sergiofdzcordero.github.io/coverage-lab/madrid.html"><img width="100%" alt="Madrid by Dijkstra" src="madrid.jpg"></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://sergiofdzcordero.github.io/coverage-lab/robot.html"><img width="100%" alt="Terminator" src="robot.jpg"></a></td><td width="50%" valign="top"><a href="https://sergiofdzcordero.github.io/coverage-lab/learning.html"><img width="100%" alt="Jump to the Goal" src="learning.jpg"></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://sergiofdzcordero.github.io/coverage-lab/ada.html"><img width="100%" alt="ADAQuant" src="ada.jpg"></a></td><td width="50%" valign="top"><a href="https://sergiofdzcordero.github.io/coverage-lab/vision.html"><img width="100%" alt="Hologram" src="vision.jpg"></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://sergiofdzcordero.github.io/coverage-lab/neuron.html"><img width="100%" alt="One perceptron" src="neuron.jpg"></a></td><td width="50%" valign="top"><a href="https://sergiofdzcordero.github.io/coverage-lab/chat.html"><img width="100%" alt="DassIt" src="chat.jpg"></a></td></tr>
+</table>
 
-**[Hologram · augmented reality](https://github.com/sergiofdzcordero/Hologram_AugmentedReality)**  
-How can a camera recognise a geometric pattern and anchor a virtual object to it? Explore our team's computer vision pipeline.
+Street maps © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [ODbL data](https://sergiofdzcordero.github.io/coverage-lab/madrid.json)
 
-**[How to Train Your Perceptron](https://liiiaamm.github.io/how-to-train-your-perceptron/)** · [Code](https://github.com/sergiofdzcordero/How-To-Train-Your-Perceptron)  
-Watch a decision boundary move as a perceptron learns AND and OR gates.
+### La abadía del eclipse · Unity · Cover art
 
-**[Dijkstra across Madrid](https://liiiaamm.github.io/GraphNav/)**  
-Explore how Dijkstra’s algorithm finds a shortest path across Madrid.
-
-*These two interactive versions are hosted by [Liam Esgueva](https://github.com/liiiaamm).*
-
-## Selected team projects
-
-- **ADAQuant** · [Demo by Liam Esgueva](https://liiiaamm.github.io/adaquant/) · A cryptocurrency screener combining historical data and streaming prices with Kafka, Spark and AWS. The platform includes dashboards, price alerts and a RAG chatbot.
-- **DassIt** · [Demo by Liam Esgueva](https://liiiaamm.github.io/dassit/) · I worked on the Next.js interface, the Django backend, database integration and Swagger API documentation for a web chatbot.
-
-[LinkedIn](https://www.linkedin.com/in/sergiofdzzcordero/) · [Research contribution in groundwater modelling](https://doi.org/10.7343/as-2025-817)
-
-
+[![La abadía del eclipse](https://sergiofdzcordero.github.io/coverage-lab/abbey.png)](https://sergiofdzcordero.github.io/coverage-lab/abbey.png)
