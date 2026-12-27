@@ -10,7 +10,7 @@ Outside work, I tutor maths and coach judo. I hold a first-degree black belt aft
 
 ## Selected projects
 
-Eight interactive demos from individual and team projects. Select a card to try it.
+Nine interactive experiences from individual and team projects. Select a card to try it.
 
 
 <table>
@@ -22,9 +22,9 @@ Eight interactive demos from individual and team projects. Select a card to try 
 
 Madrid street map © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [ODbL data](https://sergiofdzcordero.github.io/coverage-lab/madrid.json)
 
-### La abadía del eclipse · Unity · Cover art
+### La abadía del eclipse · Unity WebGL · Play the first five waves
 
-[![La abadía del eclipse](https://sergiofdzcordero.github.io/coverage-lab/abbey.png)](https://sergiofdzcordero.github.io/coverage-lab/abbey.png)
+[![La abadía del eclipse](https://sergiofdzcordero.github.io/coverage-lab/abbey.png)](https://sergiofdzcordero.github.io/coverage-lab/abbey.html)
 
 
 ## Toolkit
